@@ -1,0 +1,36 @@
+# Diagrama de la App de Reservas de Ranchos en El Salvador
+
+Este diagrama describe la estructura básica de una aplicación para reservas de ranchos en El Salvador. Puedes abrir este archivo en draw.io para editarlo y visualizarlo.
+
+## Componentes principales:
+
+- **Usuario**
+  - Registro
+  - Inicio de sesión
+  - Perfil
+
+- **Rancho**
+  - Listado de ranchos
+  - Detalles del rancho
+  - Disponibilidad
+
+- **Reserva**
+  - Calendario de reservas
+  - Solicitud de reserva
+  - Confirmación
+
+- **Administrador**
+  - Gestión de ranchos
+  - Gestión de reservas
+  - Reportes
+
+## Flujo básico:
+
+1. El usuario se registra/inicia sesión.
+2. El usuario explora el listado de ranchos.
+3. El usuario consulta la disponibilidad y realiza una reserva.
+4. El administrador gestiona las reservas y ranchos.
+
+---
+
+Este archivo es un punto de partida. Para crear el diagrama visual, abre este archivo en draw.io y utiliza las formas para representar los componentes y el flujo.
